@@ -10,10 +10,9 @@ security-sensitive overrides it with its own `SECURITY.md`; otherwise the terms 
 Use GitHub's **private vulnerability reporting**: the *Security* tab on the affected repository
 → **Report a vulnerability**. That opens a private advisory visible only to me.
 
-If that button is missing on a repository, that is my bug and not yours — report it against
-[zsh-suite](https://github.com/mova77/zsh-suite/security/advisories/new) instead and say which
-repository you meant, or use the contact address on my
-[GitHub profile](https://github.com/mova77).
+If that button is missing on a repository, that is my bug and not yours — use the contact
+address on my [GitHub profile](https://github.com/mova77) instead and say which repository you
+meant.
 
 Please include:
 
